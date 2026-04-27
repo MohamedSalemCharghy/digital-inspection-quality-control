@@ -55,18 +55,7 @@ flowchart LR
     D --> G["Component Trace History"]
 ```
 
-## Why This Is A Strong Portfolio Project
-
-- Shows practical understanding of quality assurance and traceability workflows
-- Demonstrates that I can build more than dashboards by combining forms, rules, persistence, and auditability
-- Reflects production-minded engineering through migrations, backups, healthchecks, and deployment assets
-- Maps well to manufacturing, MRO, QA, and operations-focused software roles
-
-## Portfolio Screenshots
-
 ![Digital Inspection dashboard](assets/dashboard-overview.png)
-
-Additional capture ideas are listed in [assets/README.md](assets/README.md).
 
 ## Run Locally
 
